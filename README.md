@@ -456,6 +456,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0224-basic-calculator](https://github.com/BhardwajYash18/LeetCode_Submissions/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/BhardwajYash18/LeetCode_Submissions/tree/master/0227-basic-calculator-ii) |
 | [0273-integer-to-english-words](https://github.com/BhardwajYash18/LeetCode_Submissions/tree/master/0273-integer-to-english-words) |
+| [0319-bulb-switcher](https://github.com/BhardwajYash18/LeetCode_Submissions/tree/master/0319-bulb-switcher) |
 | [0371-sum-of-two-integers](https://github.com/BhardwajYash18/LeetCode_Submissions/tree/master/0371-sum-of-two-integers) |
 | [0396-rotate-function](https://github.com/BhardwajYash18/LeetCode_Submissions/tree/master/0396-rotate-function) |
 | [0441-arranging-coins](https://github.com/BhardwajYash18/LeetCode_Submissions/tree/master/0441-arranging-coins) |
@@ -733,6 +734,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/BhardwajYash18/LeetCode_Submissions/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/BhardwajYash18/LeetCode_Submissions/tree/master/1025-divisor-game) |
 | [1227-airplane-seat-assignment-probability](https://github.com/BhardwajYash18/LeetCode_Submissions/tree/master/1227-airplane-seat-assignment-probability) |
 | [3674-minimum-operations-to-equalize-array](https://github.com/BhardwajYash18/LeetCode_Submissions/tree/master/3674-minimum-operations-to-equalize-array) |
