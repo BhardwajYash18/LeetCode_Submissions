@@ -274,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0209-minimum-size-subarray-sum](https://github.com/BhardwajYash18/LeetCode_Submissions/tree/master/0209-minimum-size-subarray-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/BhardwajYash18/LeetCode_Submissions/tree/master/0222-count-complete-tree-nodes) |
 | [0275-h-index-ii](https://github.com/BhardwajYash18/LeetCode_Submissions/tree/master/0275-h-index-ii) |
+| [0278-first-bad-version](https://github.com/BhardwajYash18/LeetCode_Submissions/tree/master/0278-first-bad-version) |
 | [0441-arranging-coins](https://github.com/BhardwajYash18/LeetCode_Submissions/tree/master/0441-arranging-coins) |
 | [0456-132-pattern](https://github.com/BhardwajYash18/LeetCode_Submissions/tree/master/0456-132-pattern) |
 | [0540-single-element-in-a-sorted-array](https://github.com/BhardwajYash18/LeetCode_Submissions/tree/master/0540-single-element-in-a-sorted-array) |
@@ -962,4 +963,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/BhardwajYash18/LeetCode_Submissions/tree/master/1352-product-of-the-last-k-numbers) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/BhardwajYash18/LeetCode_Submissions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
